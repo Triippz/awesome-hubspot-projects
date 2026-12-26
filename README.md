@@ -55,7 +55,7 @@ to a HubSpot portal.
 - [CMS JS Building Block Examples](https://github.com/HubSpot/cms-js-building-block-examples) - Several example projects to introduce developers to JS building blocks on the HubSpot CMS.
 #### Open Source
 - [RepairHub](https://github.com/Triippz/RepairHub) - Example application of a service company using HubSpot Developer Projects to build their Business on HubSpot. This project is a WIP and will evolve as the feature-set of projects grows. This also includes examples of how to connect to 3rd party (backoffice APIs).
-
+- [CRM Lead Guard & Deduplication Auditor](https://apify.com/hadj_studio/crm-lead-guard-dedup-auditor) — Automated HubSpot & GoHighLevel webhook race-condition and lead deduplication auditor available as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
